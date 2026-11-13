@@ -1,1 +1,1 @@
-<img src="vuacobac3.gif" width="100%">
+<img src="qr.png" width="100%">
