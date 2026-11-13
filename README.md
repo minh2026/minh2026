@@ -1,1 +1,1 @@
-<img src="qr.png" width="100%">
+<img src="qr2.jpg" width="100%">
